@@ -40,7 +40,7 @@
    ```sh
    VITE_REACT_APP_API_KEY = "YOUR API KEY"
    ```
-6.Run the server
+6. Run the server
    ```sh
    npm run dev
    ```
