@@ -36,7 +36,11 @@
    ```sh
    npm i
    ```
-5. Run the server
+5. Create .env file in the root and don't forget to add .env to .gitignore
+   ```sh
+   VITE_REACT_APP_API_KEY = "YOUR API KEY"
+   ```
+6.Run the server
    ```sh
    npm run dev
    ```
