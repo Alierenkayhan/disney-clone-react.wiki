@@ -57,12 +57,6 @@ This clone website is made for learning React
 You can see the product by visiting this page
  
 [<img src="https://img.shields.io/badge/Demolink-38B2AC?style=for-the-badge&logo=demolink&logoColor=white" /> ](https://disney-clone-react-alierenkayhan.vercel.app/)  
- 
-## 🏁 Roadmap
-
-- You can see the roadmap by visiting the project page
-
-[<img src="https://img.shields.io/badge/Projectplan-38B2AC?style=for-the-badge&logo=demolink&logoColor=white" /> ](https://github.com/users/Alierenkayhan/projects/2)  
   
 ## 📝 License
 
